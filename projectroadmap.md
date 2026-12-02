@@ -70,3 +70,27 @@ Errors or issues: [None]
 - [ ] Verify that saved assignments load correctly
 - [ ] Record any bugs and solutions
 - [ ] Verify six meaningful code commits on GitHub
+
+## Sprint 3 - Final Development and Presentation
+
+### Application Improvements
+- [ ] Add a grade calculator
+- [ ] Add assignment editing functionality
+- [ ] Sort assignments by due date
+- [ ] Improve error handling
+- [ ] Test the application's existing features
+
+### Project Presentation
+- [ ] Create a PowerPoint introduction slide
+- [ ] Include project title and team member
+- [ ] Include project tagline and visual
+- [ ] Upload PowerPoint to D2L
+- [ ] Add PowerPoint to KSU-IS GitHub repository
+
+### Testing and Progress
+- [ ] Test adding assignments
+- [ ] Test marking assignments completed
+- [ ] Test deleting assignments
+- [ ] Test saving and loading assignments
+- [ ] Document any bugs and fixes
+- [ ] Commit and push new development changes
